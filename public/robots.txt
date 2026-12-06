@@ -1,0 +1,14 @@
+# Block crawlers that collect text for AI training. This is a request:
+# well-behaved crawlers follow it, but nothing enforces it.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Disallow: /
+
+# Everyone else, including search engines and AI search, can visit.
+User-agent: *
+Allow: /
