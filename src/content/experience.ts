@@ -50,13 +50,14 @@ export const roles: Role[] = [
         name: 'SystemsHacks 2026',
         summary:
           'Hackathon site in plain HTML and JS on GitHub Pages. Improved from previous iterations by introducing deferring YouTube loading and reducing image sizes.',
+        href: 'https://2026.systemshacks.com/',
+      },
+      {
+        name: 'SkyHacks 2027',
+        summary:
+          'Hackathon site built in Astro with Playwright tests. Cut mobile load time (LCP) from 5.4s to 2.2s in a throttled test, fixed all 12 low-contrast text elements, and moved the 2026 site to its own subdomain at launch.',
         href: 'https://systemshacks.com/',
       },
-      // {
-      //   name: 'SystemsHacks 2027',
-      //   summary: 'In progress: wireframe and design.',
-      //   href: null,
-      // },
     ],
   },
   {
